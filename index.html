@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iLife! ファンサイト</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background-color: #fff;
+            width: 100%;
+            text-align: center;
+            padding: 30px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #ff69b4; /* アイドルらしいピンクを基調に */
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+            color: #666;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            margin: 40px 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        /* メンバーカードのスタイル */
+        .member-card {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%; /* 丸いアイコンにする */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .member-card:hover {
+            transform: scale(1.05);
+        }
+
+        .member-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .member-color-name {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* 各メンバーカラーの背景設定（文字の読みやすさを考慮） */
+        .color-pink {
+            background-color: #ffb6c1;
+            color: #fff;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+        .color-white {
+            background-color: #ffffff;
+            color: #333;
+            border: 2px solid #ddd;
+        }
+        .color-green {
+            background-color: #2ea650;
+            color: #fff;
+        }
+        .color-red {
+            background-color: #e63946;
+            color: #fff;
+        }
+        .color-blue {
+            background-color: #1d4ed8;
+            color: #fff;
+        }
+        .color-lightblue {
+            background-color: #a8dadc;
+            color: #333;
+        }
+        .color-orange {
+            background-color: #f4a261;
+            color: #fff;
+        }
+        .color-purple {
+            background-color: #8338ec;
+            color: #fff;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            color: #aaa;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>iLife! FAN SITE</h1>
+        <p>MEMBER PROFILE</p>
+    </header>
+
+    <div class="container">
+        <div class="member-card color-pink">
+            <div class="member-name">真守みゅう</div>
+            <div class="member-color-name">ピンク</div>
+        </div>
+
+        <div class="member-card color-white">
+            <div class="member-name">あいす</div>
+            <div class="member-color-name">白</div>
+        </div>
+
+        <div class="member-card color-green">
+            <div class="member-name">若葉のあ</div>
+            <div class="member-color-name">緑</div>
+        </div>
+
+        <div class="member-card color-red">
+            <div class="member-name">心花りり</div>
+            <div class="member-color-name">赤</div>
+        </div>
+
+        <div class="member-card color-blue">
+            <div class="member-name">そなたかれん</div>
+            <div class="member-color-name">青</div>
+        </div>
+
+        <div class="member-card color-lightblue">
+            <div class="member-name">虹羽みに</div>
+            <div class="member-color-name">水色</div>
+        </div>
+
+        <div class="member-card color-orange">
+            <div class="member-name">小熊まむ</div>
+            <div class="member-color-name">オレンジ</div>
+        </div>
+
+        <div class="member-card color-purple">
+            <div class="member-name">純嶺みき</div>
+            <div class="member-color-name">むらさき</div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; iLife! 非公式ファンサイト
+    </footer>
+
+</body>
+</html>
